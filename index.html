@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121512">
+  <title>Masa Poker</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <header><a href="/" class="brand"><span>♠</span> Masa Poker</a><span id="connection" role="status">Sanal fiş · 10 / 20</span></header>
+  <main>
+    <section id="lobby">
+      <div class="lobby-art" aria-hidden="true"><span>A♠</span><span>K♥</span></div>
+      <div class="entry">
+        <h1 id="lobby-title">Arkadaşlarınla poker</h1>
+        <p>No-Limit Texas Hold’em · 2–6 oyuncu</p>
+        <form id="join">
+          <label for="name">Takma ad</label>
+          <input id="name" maxlength="20" required autocomplete="nickname" placeholder="Masada görünecek adın">
+          <button id="join-button">Oda oluştur</button>
+        </form>
+      </div>
+    </section>
+    <section id="game" hidden>
+      <div class="game-header">
+        <div><h1>Poker masası</h1><p id="hand-label"></p></div>
+        <button id="invite" class="secondary">Davet linkini kopyala</button>
+      </div>
+      <div class="table">
+        <div id="seats"></div>
+        <div class="table-center"><div id="board" aria-label="Ortak kartlar"></div><p id="pot"></p></div>
+      </div>
+      <div class="game-footer" id="controls"></div>
+    </section>
+    <p id="notice" role="status"></p>
+  </main>
+  <script type="module" src="/src/client.mjs"></script>
+</body>
+</html>

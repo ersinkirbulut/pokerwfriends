@@ -1,0 +1,15 @@
+{
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "2.0.0-rc.5",
+    "cf": "1.0.0-rc.6",
+    "vite": "^8.3.8"
+  },
+  "scripts": {
+    "dev": "cf dev",
+    "build": "cf build",
+    "test": "node --test"
+  },
+  "type": "module",
+  "name": "masa-poker",
+  "private": true
+}
